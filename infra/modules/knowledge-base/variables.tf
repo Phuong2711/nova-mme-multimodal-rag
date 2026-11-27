@@ -75,5 +75,5 @@ variable "data_bucket_arn" {
 }
 
 variable "foundation_model_id" {
-    type = string
+  type = string
 }

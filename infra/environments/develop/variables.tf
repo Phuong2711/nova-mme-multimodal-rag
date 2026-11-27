@@ -60,20 +60,20 @@ variable "knowledge_base_type" {
 }
 
 variable "notebook_instance_type" {
-    type = string
-    default = "ml.t3.medium"
+  type    = string
+  default = "ml.t3.medium"
 
-    validation {
-      condition = contains(["ml.t3.medium", "ml.t3.large"], var.notebook_instance_type)
-      error_message = "Notebook instance type must in list"
-    }
-  
+  validation {
+    condition     = contains(["ml.t3.medium", "ml.t3.large"], var.notebook_instance_type)
+    error_message = "Notebook instance type must in list"
+  }
+
 }
 
 variable "notebook_platform_indentifier" {
-    type = string
+  type = string
 }
 
 variable "foundation_model_id" {
-    type = string
+  type = string
 }
