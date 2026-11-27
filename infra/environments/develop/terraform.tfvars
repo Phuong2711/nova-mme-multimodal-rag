@@ -1,0 +1,10 @@
+region                        = "us-east-1"
+environment                   = "develop"
+project                       = "phuongnv-sample"
+index_data_type               = "float32"
+index_dimension               = 3072
+index_distance_metric         = "cosine"
+knowledge_base_type           = "VECTOR"
+notebook_instance_type        = "ml.t3.medium"
+notebook_platform_indentifier = "notebook-al2023-v1"
+foundation_model_id = "amazon.nova-2-multimodal-embeddings-v1:0"
