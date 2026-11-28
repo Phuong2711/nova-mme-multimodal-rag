@@ -1,3 +1,7 @@
+output "s3_data_source_url" {
+  description = "S3 Data source bucket"
+  value       = "https://${var.region}.console.aws.amazon.com/s3/buckets/${module.s3_data_bucket.s3_data_bucket_name}?region=${var.region}&tab=objects"
+}
 output "knowledge_base_id" {
   description = "Knowledge Base ID"
   value       = module.s3_knowledge_base.knowledge_base_id
